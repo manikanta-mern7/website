@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="animated-bg"></div>
+
+  <div class="home-content fade-in">
+    <h1> RVR College Resources 📚</h1>
+    <p>Here you can view images, download PDFs, and listen to text.</p>
+
+    <!-- Images Section -->
+    <div class="image-gallery">
+      <img src="rvr.jpeg" alt="Campus View" class="welcome-img">
+     
+    </div>
+
+    <!-- PDF Downloads -->
+   <!-- PDF Downloads -->
+<div class="pdf-links">
+  <h3>Question Papers</h3>
+  <a href="select_type.html" class="glow-btn">Question Papers</a>
+  <a href="college_brochure.pdf" download class="glow-btn">Download Brochure</a>
+</div>
+
+
+    <!-- Voice Assistant -->
+    <div class="voice-assistant">
+      <h3>Listen to Text</h3>
+      <textarea id="voiceText" rows="4" cols="40">Welcome to RVR & JC college.</textarea>
+      <button onclick="speakText()" class="glow-btn">🔊 Speak</button>
+    </div>
+
+    <a href="college.html" class="glow-btn">⬅ Back to College Page</a>
+  </div>
+
+  <script>
+    // Voice Assistant Function
+    function speakText() {
+      const text = document.getElementById("voiceText").value;
+      const msg = new SpeechSynthesisUtterance(text);
+      window.speechSynthesis.speak(msg);
+    }
+  </script>
+
+</body>
+</html>

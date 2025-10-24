@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select College</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* College Buttons */
+    .college-btn {
+      display: block;
+      width: 80%;
+      margin: 15px auto;
+      padding: 12px;
+      background: linear-gradient(90deg, #ff00cc, #3333ff);
+      border: none;
+      border-radius: 25px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      text-align: center;
+      transition: 0.4s;
+    }
+
+    .college-btn:hover {
+      box-shadow: 0 0 15px #ff00cc, 0 0 30px #3333ff;
+      color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="animated-bg"></div>
+
+  <div class="home-content fade-in">
+    <h1>Select Your College 🏫</h1>
+    <p>Click on your college to go to the resources page.</p>
+
+    <!-- College Buttons -->
+    <button class="college-btn" onclick="location.href='resouces.html'">
+      KKR & KSR Institute of Technology and Sciences
+    </button>
+    
+    <button class="college-btn" onclick="location.href='resources1.html'">
+      rvr jc College of Engineering
+    </button>
+    
+    <button class="college-btn" onclick="location.href='resources.html'">
+      ABC Institute of Technology
+    </button>
+    
+    <button class="college-btn" onclick="location.href='resources.html'">
+      PQR College of Engineering
+    </button>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Exam Regulation</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Page styling */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #1e1e2f, #282846);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+      width: 90%;
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    .regulation-select {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    select {
+      padding: 10px;
+      font-size: 1.1em;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+    }
+
+    button {
+      padding: 12px;
+      background-color: #4caf50;
+      color: white;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      color: #fff;
+      text-decoration: none;
+      border: 1px solid #fff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .back-link:hover {
+      background-color: white;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Select Your Regulation 📘</h1>
+    <p>Choose the regulation under which you were admitted:</p>
+
+    <div class="regulation-select">
+      <select id="regSelect">
+        <option value="">-- Select Regulation --</option>
+        <option value="2023">R23 - Regulation 2023</option>
+        <option value="2020">R20 - Regulation 2020</option>
+        <option value="2017">R17 - Regulation 2017</option>
+        <option value="2014">R14 - Regulation 2014</option>
+        <option value="2011">R11 - Regulation 2011</option>
+      </select>
+
+      <button onclick="goToRegulation()" class="">Continue ➡</button>
+    </div>
+
+    <a href="select_paper.html" class="back-link">⬅ Back</a>
+  </div>
+
+  <script>
+    function goToRegulation() {
+      const reg = document.getElementById("regSelect").value;
+      if (!reg) {
+        alert("Please select a regulation before continuing.");
+        return;
+      }
+      // Redirect to the corresponding page
+      window.location.href = `regularpaper.html`;
+    }
+  </script>
+
+</body>
+</html>
